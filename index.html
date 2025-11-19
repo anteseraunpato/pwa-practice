@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+
+  <title>PWA Offline Sync</title>
+
+  <!-- Manifest para convertirlo en PWA -->
+  <link rel="manifest" href="manifest.json">
+
+  <meta name="theme-color" content="#317EFB">
+</head>
+
+<body>
+  <h1>PWA: Guardar y sincronizar datos</h1>
+
+  <input id="texto" placeholder="Escribe un dato">
+  <button onclick="guardar()">Guardar</button>
+
+  <p id="status">Estado: esperando acción...</p>
+
+  <script src="app.js"></script>
+</body>
+</html>
