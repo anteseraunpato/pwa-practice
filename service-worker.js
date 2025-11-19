@@ -1,21 +1,19 @@
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open("pwa-sync-v1").then((cache) => {
-      return cache.addAll([
+    caches.open("pwa-v2").then((cache) =>
+      cache.addAll([
         "./",
         "./index.html",
-        "./app.js",
         "./style.css",
-        "./manifest.json"
-      ]);
-    })
+        "./app.js",
+        "./manifest.json",
+      ])
+    )
   );
 });
 
 self.addEventListener("fetch", (event) => {
   event.respondWith(
-    caches.match(event.request).then((resp) => {
-      return resp || fetch(event.request);
-    })
+    caches.match(event.request).then((resp) => resp || fetch(event.request))
   );
 });

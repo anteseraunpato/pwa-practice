@@ -1,23 +1,32 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-
+  <meta charset="UTF-8" />
   <title>PWA Offline Sync</title>
 
-  <!-- Manifest para convertirlo en PWA -->
   <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#4CAF50">
 
-  <meta name="theme-color" content="#317EFB">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <h1>PWA: Guardar y sincronizar datos</h1>
 
+ <h1>PWA Offline Sync</h1>
+
+<div class="card">
   <input id="texto" placeholder="Escribe un dato">
   <button onclick="guardar()">Guardar</button>
+  <button onclick="sincronizar()">Forzar sincronización</button>
 
-  <p id="status">Estado: esperando acción...</p>
+  <p id="status">Esperando acción...</p>
+</div>
+
+<h2>⏳ Datos pendientes (offline)</h2>
+<ul id="offline-list"></ul>
+
+<h2>✔ Datos sincronizados (online)</h2>
+<ul id="online-list"></ul>
 
   <script src="app.js"></script>
 </body>

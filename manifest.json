@@ -1,21 +1,20 @@
 {
-  "name": "PWA Offline Sync Demo",
+  "name": "PWA Offline Sync",
   "short_name": "PWA Sync",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#317EFB",
+  "theme_color": "#4CAF50",
+  "background_color": "#f1f3f6",
   "icons": [
     {
       "src": "icon.png",
-      "sizes": "192x192",
+      "sizes": "128x128",
       "type": "image/png"
     },
     {
-      "src": "icon.png",
+      "src": "icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
   ]
 }
-
