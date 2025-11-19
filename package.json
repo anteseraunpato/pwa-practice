@@ -1,0 +1,25 @@
+{
+  "name": "pwa-practice",
+  "version": "1.0.0",
+  "description": "Práctica de persistencia de datos en PWA",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anteseraunpato/pwa-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/anteseraunpato/pwa-practice/issues"
+  },
+  "homepage": "https://github.com/anteseraunpato/pwa-practice#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
